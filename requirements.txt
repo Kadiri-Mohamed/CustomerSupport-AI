@@ -1,0 +1,12 @@
+datasets>=3.0
+transformers>=4.46
+trl>=0.20
+peft>=0.17
+accelerate
+bitsandbytes
+rouge_score
+huggingface_hub
+pandas
+matplotlib
+scikit-learn
+jupyter
